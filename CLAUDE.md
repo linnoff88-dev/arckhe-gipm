@@ -24,7 +24,7 @@ The method follows these invariant principles:
 ## Project Structure
 
 ```
-GIPM/
+arckhe-gipm/
 ├── .bmad-core/           # BMad Method configuration and workflows
 │   ├── agents/           # Specialist agent definitions (analyst, architect, dev, etc.)
 │   ├── tasks/            # Task definitions for the method
