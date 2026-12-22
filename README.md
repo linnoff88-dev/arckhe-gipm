@@ -1,26 +1,27 @@
-[![arckhe-gipm — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gipm/)
-
 # arckhe-gipm — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-gipm](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-gipm/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-gipm/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-gipm/](https://linnoff88-dev.github.io/arckhe-gipm/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `.bmad-core/` | Conteúdo publicado |
-| `.claude/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `doc/` | Conteúdo publicado |
-| `ref/` | Conteúdo publicado |
+- `CLAUDE.md`
+- `curso`
+- `doc`
+- `index.html`
+- `package-lock.json`
+- `package.json`
+- `ref`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-gipm/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-gipm)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-gipm](https://github.com/linnoff88-dev/arckhe-gipm)
+ARCKHÉ AI · [arckhe-gipm](https://github.com/linnoff88-dev/arckhe-gipm)
